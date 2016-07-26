@@ -1,11 +1,11 @@
-The <b>index.html</b> containing a visualization of all the results from the test (errors, mean response times, requests per second, etc) can be found at ```GATLING_HOME/results/<name_of_scenario_description/index.html```
+The ***index.html*** containing a visualization of all the results from the test (errors, mean response times, requests per second, etc) can be found at `$GATLING_HOME/results/<name_of_scenario_description/index.html`
 See description/interpretation of each section below
 
 ## Active Users along the Simulation
 
 Gives a timeline showing the number of active users running the simulation over the duration of the test
 
-![Active Users](https://github.com/Tzinov15/GatlingConsul/blob/master/images/active_users_along_simulation.png).
+![Active Users](images/active_users_along_simulation.png).
 
 ## Response Time Distribution
 
