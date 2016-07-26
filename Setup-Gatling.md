@@ -11,13 +11,11 @@ Copy the ```gatling-charts-highcharts-bundle-2.2.2``` folder into your directory
 ### Set Environment Variables
 Go to the ```Search``` window in Windows and search for <i> Environment Variables </i> and click on ```Edit the system environment variables```. Set <b> GATLING_HOME </b> equal to the location of the Gatling bundle. (If you put it under your C drive it should be set to ```C:\gatling-charts-highcharts-bundle-2.2.2```. Set <b>Path</b> equal to ```GATLING_HOME/bin``` (If you put it under your C drive it should be set to ```C:\gatling-charts-highcharts-bundle-2.2.2/bin```)
 
-
 ## Mac/Linux:
+Edit your rc file for your shell (.zshrc, .bashrc) to have GATLING_HOME pointing to your installation and optionally set your PATH equal to $GATLING_HOME/bin
 
 ### Copy Bundle
 Copy the ```gatling-charts-highcharts-bundle-2.2.2``` folder into your directory of choice
 
 ### Set Environment Variables
 Gatling is able to read these in at runtime therefore you do not need to set them ahead of time
-
-
