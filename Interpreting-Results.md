@@ -5,7 +5,7 @@ See description/interpretation of each section below
 
 Gives a timeline showing the number of active users running the simulation over the duration of the test
 
-![Active Users](images/active_users_along_simulation.png).
+![Active Users](https://github.com/Tzinov15/GatlingConsul/blob/master/images/active_users_along_simulation.png).
 
 ## Response Time Distribution
 
