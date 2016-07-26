@@ -8,7 +8,7 @@ Install [Java8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-dow
 Copy the `gatling-charts-highcharts-bundle-2.2.2` folder into your directory of choice. ***!! IMPORTANT !!*** Due to the MAX_PATH limitation in the Windows API, it is recommended to copy the gatling bundle directory under your C drive to prevent issues from Gatlings deeply nested libraries which could result in a file path longer than 260 characters </br>
 
 ### Set Environment Variables
-Go to the `Search` window in Windows and search for _Environment Variables_ and click on `Edit the system environment variables`. Set **GATLING_HOME** equal to the location of the Gatling bundle. (If you put it under your C drive it should be set to `C:\gatling-charts-highcharts-bundle-2.2.2`. Set **Path** equal to `GATLING_HOME/bin` (If you put it under your C drive it should be set to `C:\gatling-charts-highcharts-bundle-2.2.2/bin`)
+Go to the `Search` window in Windows and search for _Environment Variables_ and click on `Edit the system environment variables`. Set **GATLING_HOME** equal to the location of the Gatling bundle. (If you put it under your C drive it should be set to `C:\gatling-charts-highcharts-bundle-2.2.2`. Set **Path** equal to `%GATLING_HOME%/bin` (If you put it under your C drive it should be set to `C:\gatling-charts-highcharts-bundle-2.2.2/bin`)
 
 
 ## Mac/Linux:
