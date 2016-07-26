@@ -1,39 +1,32 @@
 ## Sample Scenario
 
 ```Scala
+import scala.concurrent.duration._
+
 import io.gatling.core.Predef._
 import io.gatling.http.Predef._
 import io.gatling.jdbc.Predef._
-import scala.util.Random
-import scala.concurrent.duration._
 
-// Any class that extends the Simulation class will be provided as a potential Scenario to
-class ConsulKV extends Simulation {
-
-	object Search {
-		val feeder = Iterator.continually(Map("randomString" -> (Random.alphanumeric.take(200).mkString + "___KEYVALUE")))
-		val search = repeat(1000) {
-					feed(feeder)
-					.exec(http("KEY-VALUE-PUT")
-					.put("/v1/kv/${randomString}")
-					.body(StringBody("this is some random data with the only goal of taking up space on the disk. It will be encoded in base 64 by consul anyways"))
-					.check(status.is(200))
-				)
-		}
-}
+class LocalExpress extends Simulation {
 
 	val httpProtocol = http
-		.baseURL("http://localhost:8500")
+		.baseURL("http://localhost:3000")
 		.inferHtmlResources()
 		.acceptHeader("text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8")
 		.acceptEncodingHeader("gzip, deflate")
 		.acceptLanguageHeader("en-US,en;q=0.5")
-		.userAgentHeader("Mozilla/5.0 (Windows NT 6.3; WOW64; rv:47.0) Gecko/20100101 Firefox/47.0")
+		.userAgentHeader("Mozilla/5.0 (Macintosh; Intel Mac OS X 10.11; rv:47.0) Gecko/20100101 Firefox/47.0")
 
-	val registerService = scenario("ConsulKV").exec(Search.search)
+	val headers_1 = Map("Accept" -> "*/*")
 
-	setUp( registerService.inject(
-		rampUsers(1000) over(10 seconds))
-	).protocols(httpProtocol)
+
+
+	val scn = scenario("LocalExpress")
+		.exec(http("HomePage")
+			.get("/")
+			.check(status.is(200))
+		)
+
+	setUp(scn.inject(rampUsersPerSec(1) to (500) during(20 seconds))).protocols(httpProtocol)
 }
 ```
