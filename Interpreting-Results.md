@@ -1,4 +1,4 @@
-The ***index.html*** containing a visualization of all the results from the test (errors, mean response times, requests per second, etc) can be found at `$GATLING_HOME/results/<name_of_scenario_description/index.html`
+**index.html** containing a visualization of all the results from the test (errors, mean response times, requests per second, etc) can be found at `$GATLING_HOME/results/<name_of_scenario_description/index.html`
 See description/interpretation of each section below
 
 ## Active Users along the Simulation
