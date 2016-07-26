@@ -4,4 +4,5 @@ This repo contains the full zip bundle necessary to run <a href="http://gatling.
 
 [Setup](https://github.com/Tzinov15/GatlingConsul/wiki/Setup-Gatling) <br>
 [Running](https://github.com/Tzinov15/GatlingConsul/wiki/Running-Gatling) <br>
-[Interpreting Results](https://github.com/Tzinov15/GatlingConsul/wiki/Interpreting-Results) </br>
+[Interpreting Results](https://github.com/Tzinov15/GatlingConsul/wiki/Interpreting-Results) <br>
+[Extending Scenario](https://github.com/Tzinov15/GatlingConsul/wiki/Extending-Existing-Simulation) </br>
