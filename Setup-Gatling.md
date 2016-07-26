@@ -1,5 +1,8 @@
 # Setting Up Gatling
 
+## PREREQ:
+Install <a href="http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html">Java8</a>
+
 ## Windows:
 
 ### Copy Bundle
